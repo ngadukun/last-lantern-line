@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Lantern Line — a roguelike deckbuilder</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✦%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true">
+  <div class="moon"></div>
+  <div class="stars"></div>
+  <svg class="isles" viewBox="0 0 1280 800" preserveAspectRatio="none">
+    <path d="M0 640 L180 560 L360 630 L560 545 L760 625 L980 540 L1280 620 L1280 800 L0 800 Z" fill="#0a1230"/>
+    <path d="M0 710 L240 650 L520 705 L820 640 L1080 700 L1280 660 L1280 800 L0 800 Z" fill="#060b22"/>
+    <path d="M-20 250 Q640 120 1300 260" fill="none" stroke="#3d5a80" stroke-width="3" opacity=".55"/>
+    <path d="M-20 285 Q640 160 1300 295" fill="none" stroke="#2b4266" stroke-width="2" opacity=".5"/>
+  </svg>
+  <div class="fog f1"></div><div class="fog f2"></div><div class="fog f3"></div>
+</div>
+<header id="hud"></header>
+<main id="stage"></main>
+<div id="fx" aria-hidden="true"></div>
+<div id="modal" class="hidden"></div>
+<div id="toast" class="hidden"></div>
+<script src="js/cards.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/mapgen.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/render.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
